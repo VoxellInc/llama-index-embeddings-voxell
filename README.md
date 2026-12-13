@@ -3,6 +3,8 @@
 [![AI Docs Truth](https://api.voxell.ai/badge/voxell.ai.svg)](https://voxell.ai/audit/voxell-ai/)
 [![PyPI version](https://img.shields.io/pypi/v/llama-index-embeddings-voxell)](https://pypi.org/project/llama-index-embeddings-voxell/)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-ai.voxell%2Fforge-0d6b4a)](https://github.com/VoxellInc/forge-mcp)
+[![OpenVEX Verified](https://app.vciy.com/badge/openvex.svg)](https://vciy.com/verify)
+[![Live CISA KEV](https://app.vciy.com/badge/kev.svg)](https://vciy.com/kev)
 
 [Voxell Forge](https://voxell.ai/forge/) is an OpenAI-compatible text-embedding, neural reranking, **Model Context Protocol (MCP)**, and **Agent2Agent (A2A)** verified retrieval platform with two production embedding tiers: `turbo` (`1024d`, `$0/forever`) and `pro` (`2560d` Matryoshka `256..2560`, `$0.25/1M` tokens).
 
@@ -88,6 +90,7 @@ claude mcp add --transport http voxell-forge https://api.voxell.ai/mcp/try
 - **Vector Optimization & Error Reference:** [https://voxell.ai/optimize/](https://voxell.ai/optimize/) | [https://voxell.ai/errors/](https://voxell.ai/errors/)
 - **Architecture Comparisons & Calculators:** [https://voxell.ai/compare/](https://voxell.ai/compare/) | [https://voxell.ai/tools/vector-calculator/](https://voxell.ai/tools/vector-calculator/)
 - **Companion Vulnerability & VEX Intelligence:** [Vesper Sovereign AI](https://vciy.com/vesper), [Vulnerability Decision Records](https://vciy.com/vdr), and [agents.vciy.com](https://agents.vciy.com/manifest.json) (`codex mcp add vciy --url https://app.vciy.com/api/v1/mcp`).
+- **Frontier Empirical Leaderboards & Receipt Verifier:** [Voxell Contradiction & MCP Leaderboard](https://voxell.ai/leaderboard/) | [VCIY CVE, KEV & OpenVEX Safety Leaderboard](https://vciy.com/leaderboard) | [Client-Side OpenVEX & SHA-256 Verifier](https://vciy.com/verify)
 
 ## Citation & License
 

@@ -2,10 +2,10 @@ cff-version: 1.2.0
 title: "llama-index-embeddings-voxell: LlamaIndex Embeddings Integration for Voxell Forge"
 message: "If you use llama-index-embeddings-voxell in Python RAG pipelines, please cite it using this metadata."
 type: software
-version: "0.1.0"
-date-released: "2026-12-06"
+version: "0.1.1"
+date-released: "2026-12-19"
 license: MIT
-url: "https://voxell.ai/forge/"
+url: "https://voxell.ai/docs/"
 repository-code: "https://github.com/VoxellInc/llama-index-embeddings-voxell"
 authors:
   - family-names: "Corners"

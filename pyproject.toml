@@ -27,16 +27,35 @@ dev = [
 
 [project]
 name = "llama-index-embeddings-voxell"
-version = "0.1.0"
-description = "llama-index embeddings voxell integration"
+version = "0.1.1"
+description = "LlamaIndex embeddings integration for Voxell Forge (OpenAI-compatible embeddings, Matryoshka dimensions, neural reranking, and Streamable HTTP MCP)"
 authors = [{name = "Voxell, Inc."}]
 requires-python = ">=3.10,<4.0"
 readme = "README.md"
 license = "MIT"
+keywords = [
+    "llama-index",
+    "llamaindex",
+    "embeddings",
+    "voxell",
+    "forge",
+    "mcp",
+    "rag",
+    "matryoshka",
+]
 dependencies = [
     "llama-index-core>=0.13.0,<0.15",
     "httpx>=0.27.0",
 ]
+
+[project.urls]
+Homepage = "https://voxell.ai/"
+Documentation = "https://voxell.ai/docs/"
+"Live MCP Demo" = "https://voxell.ai/mcp/#mcp-live-demo"
+"Benchmarks & Receipts" = "https://voxell.ai/retrieval/"
+"Public Docs Auditor" = "https://voxell.ai/audit/"
+Repository = "https://github.com/VoxellInc/llama-index-embeddings-voxell"
+Issues = "https://github.com/VoxellInc/llama-index-embeddings-voxell/issues"
 
 [tool.codespell]
 check-filenames = true
